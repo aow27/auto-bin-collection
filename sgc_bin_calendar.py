@@ -50,7 +50,7 @@ def build_calendar(collections):
     for item in collections:
         service = item.get("hso_servicename", "Unknown")
         next_collection_str = item.get("hso_nextcollection")
-        schedule = item.get("hso_scheduledescription", "")
+        schedule = item.get("hso_scheduledescription") or ""
 
         if not next_collection_str:
             continue
